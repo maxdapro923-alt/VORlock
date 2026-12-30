@@ -1,0 +1,28 @@
+#include <windows.h>
+
+#define IDI_VORLOCK_ICON 101
+
+IDI_VORLOCK_ICON ICON "vorlock.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName",      "VORlock Security"
+            VALUE "FileDescription",  "VORlock Offline AES-256-GCM File Vault"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "VORlock.exe"
+            VALUE "OriginalFilename", "VORlock.exe"
+            VALUE "ProductName",      "VORlock"
+            VALUE "ProductVersion",   "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
